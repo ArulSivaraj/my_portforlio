@@ -134,7 +134,7 @@ const Experience = () => {
               <div className="space-y-4">
                 <div className="flex justify-between items-center">
                   <span className="text-gray-600">Total Experience</span>
-                  <span className="font-semibold text-purple-600">4+ Months</span>
+                  <span className="font-semibold text-purple-600">12+ Months</span>
                 </div>
                 <div className="flex justify-between items-center">
                   <span className="text-gray-600">Current Role</span>

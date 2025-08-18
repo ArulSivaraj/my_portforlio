@@ -2,7 +2,7 @@ import React from 'react';
 
 const About = () => {
     const stats = [
-        { number: '10+', label: 'Web Projects Built' },
+        { number: '5+', label: 'Web Projects Built' },
         { number: '1+', label: 'Years Industry Experience' },
         { number: '5+', label: 'Technologies Mastered' },
         { number: '3+', label: 'Certifications Earned' }
