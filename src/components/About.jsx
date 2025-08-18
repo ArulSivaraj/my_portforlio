@@ -66,7 +66,7 @@ const About = () => {
                             </div>
                         </div>
 
-                        <div className="mt-8">
+                        <div className="mt-8 flex flex-wrap gap-4">
                             <a 
                                 href="/Arul Sivaraj resume.docx"
                                 download="Arul_Sivaraj_Resume.docx"
@@ -75,7 +75,17 @@ const About = () => {
                                 <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
                                     <path fillRule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clipRule="evenodd" />
                                 </svg>
-                                Download CV
+                                Download CV (Word)
+                            </a>
+                            <a 
+                                href="/Arul Sivaraj resume.pdf"
+                                download="Arul_Sivaraj_Resume.pdf"
+                                className="bg-gradient-to-r from-blue-600 to-cyan-600 text-white px-8 py-3 rounded-full font-semibold hover:from-blue-700 hover:to-cyan-700 transition-all duration-300 hover:scale-105 hover:shadow-lg inline-flex items-center gap-2"
+                            >
+                                <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fillRule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clipRule="evenodd" />
+                                </svg>
+                                Download CV (PDF)
                             </a>
                         </div>
                     </div>
